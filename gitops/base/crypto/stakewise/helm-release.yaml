@@ -20,10 +20,27 @@ spec:
     enabled: false
     initImageBusybox:
       repository: "docker.io/library/busybox"
-      tag: "1.34"
+      tag: "1.35"
     initImage:
       repository: "europe-west4-docker.pkg.dev/stakewiselabs/public/validator-init"
-      tag: "v1.0.2"
+      tag: "v1.4.32"
+    image:
+      pullPolicy: IfNotPresent
+      prysm:
+        repository: "ghcr.io/anthr76/prysm/validator"
+        tag: "v2.0.5"
+      prysmGnosis:
+        repository: "ghcr.io/gnosischain/gbc-prysm-validator"
+        tag: "v2.0.4-gbc"
+      lighthouse:
+        repository: "sigp/lighthouse"
+        tag: "v2.0.1"
+      lighthouseGnosis:
+        repository: "ghcr.io/gnosischain/gbc-lighthouse"
+        tag: "v2.0.1-gbc"
+      teku:
+        repository: "consensys/teku"
+        tag: "21.12.1"
     nodeSelector:
       kubernetes.io/arch: amd64
     network: prater
