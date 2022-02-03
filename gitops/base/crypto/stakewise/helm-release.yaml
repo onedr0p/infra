@@ -41,8 +41,6 @@ spec:
       teku:
         repository: "consensys/teku"
         tag: "21.12.1"
-    nodeSelector:
-      kubernetes.io/arch: amd64
     network: prater
     graffiti: "kutara"
     prometheusRule:
